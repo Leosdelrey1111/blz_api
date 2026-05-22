@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 
 class MenuItems {
   final String title;
-  final String subTitle;
+  final String subtitle;
   final String url;
   final IconData icon;
 
   const MenuItems({
     required this.title,
-    required this.subTitle,
+    required this.subtitle,
     required this.url,
     required this.icon,
   });
@@ -17,14 +17,58 @@ class MenuItems {
 const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Botones',
-    subTitle: 'varios botones en flutter',
+    subtitle: 'Varios botones en Flutter',
     url: '/buttons',
     icon: Icons.smart_button_rounded,
   ),
+
   MenuItems(
     title: 'Tarjetas',
-    subTitle: 'Un contenedor estilizado',
+    subtitle: 'Un contenedor estilizado',
     url: '/cards',
     icon: Icons.credit_card,
   ),
+
+  MenuItems(
+    title: 'Progress Indicator',
+    subtitle: 'Generales y controlados',
+    url: '/progress',
+    icon: Icons.refresh_rounded,
+  ),
+
+  MenuItems(
+    title: 'Snackbars y Dialogos',
+    subtitle: 'Indicadores en pantalla',
+    url: '/snackbars',
+    icon: Icons.info_outline_rounded,
+  ),
+
+  MenuItems(
+    title: 'Animated Container',
+    subtitle: 'Stateful Widgets',
+    url: '/animated-container',
+    icon: Icons.animation,
+  ),
+
+  MenuItems(
+    title: 'Introducción a la aplicación',
+    subtitle: 'Tutorial introductorio',
+    url: '/tutorial',
+    icon: Icons.accessible_rounded,
+  ),
+  
+  MenuItems(
+    title: 'cambiar tema',
+    subtitle: 'cambiar tema de la aplicación',
+    url: '/theme-change',
+    icon: Icons.color_lens_outlined,
+  ),
+
+  MenuItems(
+    title: 'Riverpod counter',
+    subtitle: 'Ejemplo de uso de Riverpod',
+    url: '/counter-riverpod',
+    icon: Icons.add,
+  )
+
 ];

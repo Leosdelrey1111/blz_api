@@ -45,7 +45,7 @@ class _CustomeListTitle extends StatelessWidget {
       leading: Icon(menuItem.icon, color: colors.primary),
       trailing: Icon(Icons.arrow_forward_ios_outlined),
       title: Text(menuItem.title),
-      subtitle: Text(menuItem.subTitle),
+      subtitle: Text(menuItem.subtitle),
       onTap: () {
         //FIXME: Cambiar pantalla
         // Navigator.of(
