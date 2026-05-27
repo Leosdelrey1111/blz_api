@@ -56,7 +56,7 @@ const appMenuItems = <MenuItems>[
     url: '/tutorial',
     icon: Icons.accessible_rounded,
   ),
-  
+
   MenuItems(
     title: 'cambiar tema',
     subtitle: 'cambiar tema de la aplicación',
@@ -69,6 +69,5 @@ const appMenuItems = <MenuItems>[
     subtitle: 'Ejemplo de uso de Riverpod',
     url: '/counter-riverpod',
     icon: Icons.add,
-  )
-
+  ),
 ];
