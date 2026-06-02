@@ -67,7 +67,7 @@ const appMenuItems = <MenuItems>[
   MenuItems(
     title: 'Riverpod counter',
     subtitle: 'Ejemplo de uso de Riverpod',
-    url: '/counter-riverpod',
+    url: '/counter_riverpood',
     icon: Icons.add,
   ),
 ];
